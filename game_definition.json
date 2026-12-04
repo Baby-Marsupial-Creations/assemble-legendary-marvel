@@ -464,6 +464,13 @@
         "showAlways": true,
         "icon": "view_module",
         "fields": ["bystanders", "masterStrikes", "schemeTwists", "wounds"]
+      },
+      {
+        "id": "unofficial_content",
+        "displayName": "Unofficial content",
+        "type": "text",
+        "content": "Unofficial fan-made content. Assemble Randomizer is not affiliated with, endorsed by or sponsored by Marvel, The Walt Disney Company or Upper Deck. Marvel and all related names are trademarks of their respective owners. Legendary is a registered trademark of The Upper Deck Company.",
+        "subtitle": "Unofficial fan-made content. Assemble Randomizer is not affiliated with, endorsed by or sponsored by Marvel, The Walt Disney Company or Upper Deck. Marvel and all related names are trademarks of their respective owners. Legendary is a registered trademark of The Upper Deck Company."
       }
     ],
     "layoutOptions": {
