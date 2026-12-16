@@ -4,7 +4,7 @@
     "name": "Venom",
     "heroes": [
       {
-        "name": "Carnage",
+        "name": "Carnage_Venom",
         "displayName": "Carnage",
         "team": "Venomverse",
         "types": [

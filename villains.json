@@ -64,7 +64,7 @@
                 "displayName": "Juggernaut"
             },
             {
-                "name": "Kingpin",
+                "name": "Kingpin_Villains",
                 "team": "Crime Syndicate",
                 "types": [
                     "Covert",
@@ -84,7 +84,7 @@
                 "displayName": "Kraven"
             },
             {
-                "name": "Loki",
+                "name": "Loki_Villains",
                 "team": "Foes Of Asgard",
                 "types": [
                     "Covert",
@@ -93,7 +93,7 @@
                 "displayName": "Loki"
             },
             {
-                "name": "Magneto",
+                "name": "Magneto_Villains",
                 "team": "Brotherhood",
                 "types": [
                     "Ranged",
@@ -102,7 +102,7 @@
                 "displayName": "Magneto"
             },
             {
-                "name": "Mysterio",
+                "name": "Mysterio_Villains",
                 "team": "Sinister Six",
                 "types": [
                     "Covert",
@@ -133,7 +133,7 @@
                 "displayName": "Sabretooth"
             },
             {
-                "name": "Ultron",
+                "name": "Ultron_Villains",
                 "team": "Unaffiliated",
                 "types": [
                     "Tech"
@@ -181,7 +181,7 @@
                 "displayName": "Dr. Strange"
             },
             {
-                "name": "Nick_Fury",
+                "name": "Nick_Fury_Villains",
                 "postRandomization": {
                     "conditionalRules": [
                         {
@@ -239,7 +239,7 @@
                 "displayName": "Odin"
             },
             {
-                "name": "Professor_X",
+                "name": "Professor_X_Villains",
                 "postRandomization": {
                     "conditionalRules": [
                         {
@@ -308,7 +308,7 @@
                 "displayName": "Cops"
             },
             {
-                "name": "Multiple_Man",
+                "name": "Multiple_Man_Villains",
                 "displayName": "Multiple Man"
             },
             {
